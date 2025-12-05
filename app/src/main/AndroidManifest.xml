@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Navigation3">
         <activity
-            android:name=".koin.KoinViewModelsActivity"
+            android:name=".tablayout.TabLayoutActivity"
             android:exported="true"
             android:theme="@style/Theme.Navigation3">
             <intent-filter>
